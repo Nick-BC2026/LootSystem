@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loot Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Dungeon Loot Tracker</h1>
+        
+        <div id="message-area"></div>
+
+        <div>
+            <label for="loot-name">Loot Name:</label>
+            <input type="text" id="loot-name">
+        </div>
+        <div>
+            <label for="loot-value">Loot Value:</label>
+            <input type="number" id="loot-value" min="0">
+        </div>
+        <button id="add-loot-btn">Add Loot</button>
+
+        <h2>Inventory</h2>
+        <ul id="loot-list"></ul>
+        
+        <h3>Total Value: <span id="total-value">0</span></h3>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
